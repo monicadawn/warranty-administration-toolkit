@@ -1,0 +1,3 @@
+contract_id,claim_id,contract_status,claim_paid,ledger_paid
+C1,A,active,100.00,100.00
+C2,B,cancelled,50.00,40.00
